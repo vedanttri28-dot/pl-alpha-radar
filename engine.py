@@ -1,5 +1,5 @@
 # =============================================================================
-# engine.py  —  Analytics engine for PL Alpha Radar
+# engine.py  —  Analytics engine for Alpha Radar
 #
 # The holdings file gives us weights, not prices. This module recovers the
 # price information that is hidden inside the benchmark weights, then uses it

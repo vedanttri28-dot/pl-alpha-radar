@@ -1,4 +1,4 @@
-# PL Alpha Radar
+# Alpha Radar
 
 Institutional sales dashboard built on 10 months of mutual fund holdings.
 

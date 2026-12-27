@@ -1,6 +1,6 @@
 # =============================================================================
-#  PL ALPHA RADAR
-#  Institutional Sales Dashboard  |  Prabhudas Lilladher
+#  ALPHA RADAR
+#  Institutional Sales Dashboard
 #
 #  Answers three questions for a sales desk, in this order:
 #     1. WHO do I call today?
@@ -21,7 +21,7 @@ import streamlit as st
 
 import engine as E
 
-st.set_page_config(page_title="PL Alpha Radar",
+st.set_page_config(page_title="Alpha Radar",
                    page_icon="◼",
                    layout="wide",
                    initial_sidebar_state="expanded")
@@ -214,7 +214,7 @@ def fmt(v, unit="", dp=2, sign=False):
 # ── SIDEBAR ──────────────────────────────────────────────────────────────────
 with st.sidebar:
     st.markdown(f'<div style="font-size:1rem;font-weight:800;letter-spacing:3px;'
-                f'color:{GOLD};padding-bottom:2px;">PL CAPITAL</div>'
+                f'color:{GOLD};padding-bottom:2px;">DASHBOARD</div>'
                 f'<div style="font-size:.6rem;letter-spacing:1.5px;color:{MUTED};'
                 f'margin-bottom:16px;">ALPHA RADAR</div>', unsafe_allow_html=True)
 
@@ -328,7 +328,7 @@ st.markdown(f"""
     <div class="t2">Institutional Equity Sales &middot; Fund Positioning</div>
     <div class="t1">Alpha Radar</div>
   </div>
-  <div class="logo">PL CAPITAL<small>Prabhudas Lilladher</small></div>
+  <div class="logo">DASHBOARD</div>
 </div>
 """, unsafe_allow_html=True)
 
@@ -2068,5 +2068,5 @@ with TABS[9]:
              .sort_values(["Snapshots", "Constituents"], ascending=False))
         table(b, height=400)
 
-    st.caption("PL Alpha Radar · built for the Prabhudas Lilladher institutional "
+    st.caption("Alpha Radar · built for the institutional "
                "sales desk · derived analytics, not an official performance record")

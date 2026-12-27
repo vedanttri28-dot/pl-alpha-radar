@@ -1,4 +1,4 @@
-# PL Alpha Radar — theme
+# Alpha Radar — theme
 # Streamlit themes the widgets and dataframes itself, so the palette has to be
 # set here as well as in the CSS, otherwise tables and dropdowns render light.
 
